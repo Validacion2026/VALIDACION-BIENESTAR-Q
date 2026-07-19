@@ -1,0 +1,35 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>VALIDACIÓN DATOS</title>
+    <style>
+        /* Elimina márgenes y asegura que el contenedor ocupe el 100% de la pantalla */
+        html, body {
+            margin: 0;
+            padding: 0;
+            width: 100%;
+            height: 100%;
+            overflow: hidden;
+            background-color: #000000; /* Fondo negro por defecto */
+        }
+
+        /* Configura el iframe para que sea responsivo y ocupe todo el espacio */
+        iframe {
+            width: 100%;
+            height: 100%;
+            border: none;
+            display: block;
+        }
+    </style>
+</head>
+<body>
+
+    <!-- Contenedor principal que llama a tu Web App de Google Apps Script -->
+    <iframe src="https://script.google.com/macros/s/AKfycbxMAsuCNeWSk-YsqkbOfNprzAwzqoHva4VIFaKlqsU-QAGWbeqpsHqoN4fY28igKfSO/exec" 
+            allow="geolocation; microphone; camera; midi; vr; accelerometer; gyroscope; payment; laser; display-capture">
+    </iframe>
+
+</body>
+</html>
